@@ -13,4 +13,13 @@
 
 把刚刚下载下来的SwitchySharp.crx文件拖拽到扩展程序页面，松开鼠标，弹出的安装提示点【添加】，如下图：
 
-![](https://qnzlsw.bl3301.livefilestore.com/y2m-l2e1WkQxuOLwm-4SmXgzFxXmTAGC9dL7ke2RGHbiMCZ1wsTE8El-iyBm1HaOoNG0SDR-QsBO-rgKwits2k6oRXa6nwpsENekLPNQb6BJsogJab7ERmuFR9tUZDH9OvT/Image%201.png?psid=1)
+![](https://qnyceq.bl3301.livefilestore.com/y2mh0dfVcT-htWdZospc4kJ1VKXI8ni-q1M2bpGB8wm82B5fGvMK-9jZABTgJtF_5oQH6DnbYrWjQy8ILvqqV5Jo6ybsb0Fs0Ra_D1BC8A1UfhmuA0PZsv43R1OJt3fNqtX/psb.png?psid=1)
+
+安装成功后会自动打开SwitchySharp 选项页面。
+### 2）导入SwitchySharp的配置文件
+先去我网盘将我设置好的配置文件（SwitchyOptions.bak）下载下来：http://pan.baidu.com/s/1i3FpMr7
+
+再点SwitchySharp 选项页上的【导入/导出】（如下图），接着点【从文件恢复】（如下图），会弹出定位窗口，定位到刚刚下载的SwitchyOptions.bak文件，点确定导入。
+
+![](https://qnyceq.bl3301.livefilestore.com/y2mctI_jZODehcXpEowRPAayGKdKDpi_UK19bqjeDsQf9vK7eOQ9RZm4wwKDrJZiYj58CgBNTwsyT2P8fwEgjrQAcffrNhztmD4cpjceDcsqHaw5yyVrnmoB3rMaXOfqwfI/psb%20%281%29.png?psid=1)
+
