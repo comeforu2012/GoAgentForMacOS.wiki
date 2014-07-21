@@ -60,4 +60,4 @@
 ***
 
 **需要注意**：如果打开一些https链接出现<安全证书不受信任>的情况，只需要导入goagnt文件夹下的CA.crt证书就可以解决此问题。
-导入证书方法请看另一篇：**[导入goagnt证书方法](https://github.com/comeforu2012/GoAgentForMacOS/wiki/2%E3%80%81%E5%AF%BC%E5%85%A5GoAgent%E8%AF%81%E4%B9%A6%E6%96%B9%E6%B3%95)**
+导入证书方法请看另一篇：**[导入GoAgent证书方法](https://github.com/comeforu2012/GoAgentForMacOS/wiki/2%E3%80%81%E5%AF%BC%E5%85%A5GoAgent%E8%AF%81%E4%B9%A6%E6%96%B9%E6%B3%95)**
