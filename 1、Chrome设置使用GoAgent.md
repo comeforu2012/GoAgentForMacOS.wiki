@@ -50,10 +50,12 @@
 点这个链接去把我已经设置好的goagnt下载下来：http://pan.baidu.com/s/1esy1S
 ### 2）解压goagnt
 下载后解压出来，解压的时候选择【解压到当前的文件夹】这样的操作，因为压缩包内已经包含goagnt这个文件夹，确保打开goagnt文件夹就能看见里面的十个文件，然后把goagnt文件夹拖拽到如下图位置，确认路径没有错误。
+
 ![](https://qnyceq.bl3301.livefilestore.com/y2mjH7QanAB3H6WuTwjQUo7y5ntHdbwlpyVhNmH3uIrDoic4Ajc9_9XJ7SRPgufvt7P-fkOCzDGRyzipw0dGkZ5HQf2finj3tpVy379mBYuh-YB8QKJZb1fP_3N8u2JMgNU/psb%20%285%29.png?psid=1)
 
 ### 3）运行goagnt
 打开终端，输入cd goagnt回车，然后再输入python proxy.py回车，如下图：
+
 ![](https://qnyceq.bl3301.livefilestore.com/y2mq1Kp_xOUc5LfgjkIIt-1xCaDLRPzIpUh5lZSv7631jH1vAMHVmIWJ-wk0hmLYQgdm4WuW-fd2gSk0GkEXM53jjHiC8xIaDdDei5BwS2WX2Y4Q4nLrvFi-T_vSnhaKa6s/psb%20%286%29.png?psid=1)
 
 这一步完成后就可以用之前设置好的chrome浏览器上外网了。以后每次使用只需要执行此步即可。
