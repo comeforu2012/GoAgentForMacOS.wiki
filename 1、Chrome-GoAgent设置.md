@@ -13,4 +13,4 @@
 
 把刚刚下载下来的SwitchySharp.crx文件拖拽到扩展程序页面，松开鼠标，弹出的安装提示点【添加】，如下图：
 
-![](https://onedrive.live.com/embed?cid=2020164D8111718A&resid=2020164D8111718A%21164&authkey=ADDV1Hoa1nUbNjY)
+![](https://qnzlsw.bl3301.livefilestore.com/y2m-l2e1WkQxuOLwm-4SmXgzFxXmTAGC9dL7ke2RGHbiMCZ1wsTE8El-iyBm1HaOoNG0SDR-QsBO-rgKwits2k6oRXa6nwpsENekLPNQb6BJsogJab7ERmuFR9tUZDH9OvT/Image%201.png?psid=1)
