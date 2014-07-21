@@ -25,9 +25,9 @@
 
 弹出确认导入的对话框，点【确定】，导入成功，再点【确定】，如下图：
 
-![](https://qnyceq.bl3301.livefilestore.com/y2pDM5fTy5hIWLhUFC_x41kochMrYxNLtsApV1CnS9zbK9lrg7xi3pMS6QMlKS1j1BIrJNv-UBO2B7_tFbXVIZgJVB_5Nv2IEzanzs21zZrn1o/psb%20%282%29.png?psid=1)
+![](https://qnyceq.bl3301.livefilestore.com/y2mX6_9qIG3BHXTFPGbOK7BakZJJXFHvMvPBT3MJEO7P61K4oeaE1iGoefHKTVIeMxnuZtU33kzq5sY4GTgrF7Oo35te5lwwSkthGUcCuvkb2c/psb%20%282%29.png?psid=1)
 
-![](https://qnyceq.bl3301.livefilestore.com/y2pY2P9SiVExcdYbMFQhlt0CnZOjsNaJjvmPVdKCpGW5N32V9hhlt8LSaTdLCnadDuFqbPIgZ4h5-Yie8EKZIPEOiHwK5eWQPoyL1tK_IZPM9s/psb%20%283%29.png?psid=1)
+![](https://qnyceq.bl3301.livefilestore.com/y2m3jRI2l3RHPxaRrl8PwAKUEdOaPDf8v8Zw5z-0NeNvhks6r2dnnY-hGjCgKKB1tzqn_2lWhSPUvueSkcHGlHl79cVjzu4BvuS8lk7WQ0xzy6Rz1RTCtpVOn4L5vsl4bAm/psb%20%283%29.png?psid=1)
 
 如果导入设置这一步提示“备份文件已损坏”，那就再试一次。
 
