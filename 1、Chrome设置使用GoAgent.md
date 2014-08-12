@@ -47,9 +47,9 @@
 
 ###  第二步：下载 和 运行goagnt
 ####  1）下载goagnt
-点这个链接去把我已经设置好的goagnt下载下来：http://pan.baidu.com/s/1esy1S
+点这个链接去把我已经设置好的goagnt下载下来：http://pan.baidu.com/s/1qWBGTnm
 ####  2）解压goagnt
-下载后解压出来，解压的时候选择【解压到当前的文件夹】这样的操作，因为压缩包内已经包含goagnt这个文件夹，确保打开goagnt文件夹就能看见里面的十个文件，然后把goagnt文件夹拖拽到如下图位置，确认路径没有错误。
+下载后解压出来，解压的时候选择【解压到当前的文件夹】这样的操作，因为压缩包内已经包含goagnt这个文件夹，确保打开goagnt文件夹就能看见里面的十个文件，然后把goagnt文件夹拖拽到如下图位置，确认路径没有错误（下图左边的红箭头所指的地方写的名字是aa，这个在你那里可能是别的名字，只要认准是那个”小房子“的图标就行）。
 
 ![](https://qnyceq.bl3301.livefilestore.com/y2mjH7QanAB3H6WuTwjQUo7y5ntHdbwlpyVhNmH3uIrDoic4Ajc9_9XJ7SRPgufvt7P-fkOCzDGRyzipw0dGkZ5HQf2finj3tpVy379mBYuh-YB8QKJZb1fP_3N8u2JMgNU/psb%20%285%29.png?psid=1)
 
