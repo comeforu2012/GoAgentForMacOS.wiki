@@ -48,8 +48,9 @@
 ###  第二步：下载 和 运行goagnt
 ####  1）下载goagnt
 点下面任意一个链接去把我已经设置好的goagnt下载下来：
-* 好盘：http://howfile.com/file/d6wfyr2/96058b84/
-* 百度盘：http://pan.baidu.com/s/1eQJ9m4U 提取密码：mrux
+* 好盘：http://hf928.com/file/d6wfyr2/c7bac382/
+* 百度盘：http://pan.baidu.com/s/1gdMN5jt 提取密码：i8tj
+* SHA1: 7CF3D1387CE8F2E51912613763AB10281C8359E2
 
 ####  2）解压goagnt
 下载后解压出来，解压的时候选择【解压到当前的文件夹】这样的操作，因为压缩包内已经包含goagnt这个文件夹，确保打开goagnt文件夹就能看见里面的十个文件，然后把goagnt文件夹拖拽到如下图位置，确认路径没有错误（下图左边的红箭头所指的地方写的名字是aa，这个在你那里可能是别的名字，只要认准是那个”小房子“的图标就行）。
